@@ -1442,6 +1442,13 @@
     toml "^3.0.0"
     urijs "^1.19.1"
 
+"@suncewallet/txrep@^2.0.0":
+  version "2.0.0"
+  resolved "https://registry.yarnpkg.com/@suncewallet/txrep/-/txrep-2.0.0.tgz#ac94e298c3ed7abde81dfdc4edc6592be67cbe73"
+  integrity sha512-6EGahpvYFrCn/VY6SrxHwnMt+QwGISHbFDGpwaKdm1d0TNsY+tvK658G9rseg1MLRA1sVuqAfixSA2Bni+JxjQ==
+  dependencies:
+    bignumber.js "^9.1.2"
+
 "@types/jss@^9.5.6":
   version "9.5.8"
   resolved "https://registry.npmjs.org/@types/jss/-/jss-9.5.8.tgz"
