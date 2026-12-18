@@ -59,7 +59,7 @@
     "@stellar/stellar-sdk": "*"
   },
   "dependencies": {
-    "@suncewallet/txrep": "^2.0.0"
+    "@suncewallet/txrep": "^3.0.0"
   },
   "devDependencies": {
     "@bitjson/typedoc": "^0.15.0-0",
