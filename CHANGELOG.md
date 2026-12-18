@@ -2,6 +2,21 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## 1.2.0 (@suncewallet/stellar-uri, 2026-12-18)
+
+
+### Features
+
+* `verifySignatureDetails()` returns `{ status: 'verified', signingKey }`, `{ status: 'unsigned' }` or `{ status: 'invalid' }`, so callers can see which stellar.toml key signed a request ([f2bbd5d](https://github.com/SunceWallet/stellar-uri/commit/f2bbd5d))
+* `getReplacements({ strict: true })` rejects malformed, duplicate, conflicting or unused SEP-7 replacements instead of skipping them ([f2bbd5d](https://github.com/SunceWallet/stellar-uri/commit/f2bbd5d))
+
+
+### Dependencies
+
+* depend on `@suncewallet/txrep` ^3.0.0, which rejects prototype paths in replacements, keeps allowTrust authorize values, v2 preconditions, signed payload signers and pool share trustlines, and escapes strings as SEP-11 requires ([af96bc2](https://github.com/SunceWallet/stellar-uri/commit/af96bc2), [337ebeb](https://github.com/SunceWallet/stellar-uri/commit/337ebeb))
+
+
+
 <a name="3.0.1"></a>
 ## [3.0.1](https://github.com/stellarguard/stellar-uri/compare/v3.0.0...v3.0.1) (2021-05-29)
 
